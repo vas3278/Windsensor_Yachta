@@ -2,9 +2,6 @@
 name: Build Windsensor Yachta
 
 on:
-  push:
-    branches:
-      - '1.23-compact'
   workflow_dispatch:
 
 permissions:
